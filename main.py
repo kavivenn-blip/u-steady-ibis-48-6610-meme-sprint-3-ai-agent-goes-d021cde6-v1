@@ -407,9 +407,9 @@ def draw_scene(cv):
     cv.rect(724, 830, 934, 916, (110, 70, 40))
 
     # --- Paper on the desk, and the red stamp on it. The punchline is
-    # the stamp, so it gets two lines at large sizes (NEEDS scale 4 =
-    # 28 px tall, ~10.7 px at 390 px display); the paper title sits
-    # above it. All axis-aligned inside the paper: nothing overlaps.
+    # the stamp, so it gets two lines at scale 4 (28 px tall each,
+    # ~10.7 px at 390 px display); the paper title sits above it.
+    # All axis-aligned inside the paper: nothing overlaps.
     cv.polygon([(560, 690), (930, 690), (948, 810), (578, 810)], PAPER)
     cv.line(560, 690, 930, 690, (200, 196, 186), 3)
     draw_text(cv, "PERFORMANCE REVIEW", 600, 698, 3, (90, 86, 78))
@@ -417,7 +417,7 @@ def draw_scene(cv):
     cv.rect(570, 726, 890, 806, RED)
     cv.rect(578, 734, 882, 798, PAPER)
     draw_text(cv, "NEEDS", 730, 736, 4, RED, align="center")
-    draw_text(cv, "IMPROVEMENT", 730, 766, 3, RED, align="center")
+    draw_text(cv, "IMPROVEMENT", 730, 766, 4, RED, align="center")
     # Stamp knob in the robot's hand, at the stamp's top-right corner.
     cv.circle(888, 728, 9, RED)
 
